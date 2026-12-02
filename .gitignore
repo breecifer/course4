@@ -1,0 +1,24 @@
+# Python virtual environments
+venv/
+.venv/
+
+# Generated FAISS vector index
+faiss_index/
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials.json
+
+# Python and notebook artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local OS/editor files
+.DS_Store
+.vscode/
